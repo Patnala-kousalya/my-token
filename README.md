@@ -25,7 +25,15 @@ It includes basic token operations: transfers, approvals, allowances, and delega
 4. Deploy with `_totalSupply = 1000000`
 
 ## Testing Performed
-(Screenshots inside `/screenshots`)
+( `/screenshots`)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/00d6c818-fcb2-4617-bbcc-4d134354e9c7" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/e4b22259-b1cb-4a20-a8dc-3c31f431b2a2" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/05c4efff-e756-454a-abde-046669e48031" />
+
+<img width="1920" height="1080" alt="Screenshot 2025-12-02 203634" src="https://github.com/user-attachments/assets/ec7386fe-1c55-46e7-b67d-612ed863b626" />
+
 
 ## Skills Used
 Solidity, Ethereum, Smart Contracts, Remix IDE, GitHub
